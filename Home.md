@@ -1,0 +1,31 @@
+Welcome to the group-15-repo wiki!
+
+## Introduction
+
+This is our agile project , our group is (no. 15)
+* Ye Fang
+* Bo Feng
+* Yifan Dong
+
+## Stakeholder register
+This is a complete stakeholder register for your project.  
+This template has been designed by Group 15.
+|Stakeholder  | Title |Role|Power|Interest|Requirements|Communication
+|--|--|--|--|--|--|--|
+|Ye Fang|Manager|Sponsor|H|H|Finish the task effectively and manager it skillfully|WeChat group|
+|Bo Feng|Developer|Developer|H|H|Finish the task effectively,manager it skillfully and understand some new words|
+|Yifan Dong|CEO|Developer|H|H|Finish the task effectively and manager it skillfully|
+
+## Personal
+
+
+## Resource list
+Deliverables| Resource name | Amount of resources |Cost
+|--|--|--|--|
+Task|Description  |  
+
+![](https://i.loli.net/2021/09/28/aQuUmtklBP6NEKz.png)
+
+#Meeting reports
+
+#Gantt chart
