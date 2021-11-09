@@ -7,7 +7,7 @@ This is our agile project , our group is (no. 15)
 * Bo Feng
 * Yifan Dong
 
-## Stakeholder register
+## Stakeholder register <B>
 This is a complete stakeholder register for your project.  
 This template has been designed by Group 15.
 |Stakeholder  | Title |Role|Power|Interest|Requirements|Communication
