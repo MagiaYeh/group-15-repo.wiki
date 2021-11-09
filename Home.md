@@ -16,7 +16,8 @@ This template has been designed by Group 15.
 |Bo Feng|Developer|Developer|H|H|Finish the task effectively,manager it skillfully and understand some new words|
 |Yifan Dong|CEO|Developer|H|H|Finish the task effectively and manager it skillfully|
 
-## Personal
+## Personal introuduce
+[3 persons](https://github.com/MagiaYeh/group-15-repo/blob/master/Welcome%20file%20(6).html)
 
 
 ## Resource list
