@@ -32,3 +32,4 @@ Task|Description  |
 #Gantt chart
 
 # Meeting repo
+[repo](https://github.com/MagiaYeh/group-15-repo/blob/master/2(1).docx)
