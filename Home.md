@@ -20,6 +20,8 @@ This template has been designed by Group 15.
 [3 persons](https://github.com/MagiaYeh/group-15-repo/blob/master/Welcome%20file%20(6).html)
 [3 persons-2](https://github.com/MagiaYeh/group-15-repo/blob/master/Welcome%20file%20(9).html)
 [3 persons-3](https://github.com/MagiaYeh/group-15-repo/blob/master/Welcome%20file%20(5).html)
+These are the picture.
+
 ## Resource list (F)
 Deliverables| Resource name | Amount of resources |Cost
 |--|--|--|--|
