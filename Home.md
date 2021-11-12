@@ -17,12 +17,12 @@ This template has been designed by Group 15.
 |Yifan Dong|CEO|Developer|H|H|Finish the task effectively and manager it skillfully|
 
 ## Personal introuduce (C)
-[3 persons](https://github.com/MagiaYeh/group-15-repo/blob/master/Welcome%20file%20(6).html)
-[3 persons-2](https://github.com/MagiaYeh/group-15-repo/blob/master/Welcome%20file%20(9).html)
-[3 persons-3](https://github.com/MagiaYeh/group-15-repo/blob/master/Welcome%20file%20(5).html)
 These are the picture.
-[person 1](https://github.com/MagiaYeh/group-15-repo/blob/master/%E5%BE%AE%E4%BF%A1%E5%9B%BE%E7%89%87_20211111153958.png)
-
+[person 1](https://obohe.com/i/2021/11/12/qjnx4t.png)
+[person 2](https://obohe.com/i/2021/11/12/xrylwj.png)
+![person 2](https://obohe.com/i/2021/11/12/xrymtj.png)
+![person 3](https://obohe.com/i/2021/11/12/xslq78.png)
+![person 3](https://obohe.com/i/2021/11/12/xslow7.png)
 ## Resource list (F)
 Deliverables| Resource name | Amount of resources |Cost
 |--|--|--|--|
