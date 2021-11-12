@@ -21,7 +21,8 @@ This template has been designed by Group 15.
 |Yifan Dong|CEO|Developer|H|H|Finish the task effectively and manager it skillfully|
 
 ## Personal introuduce (C)
-These are the picture.
+These are the pictures.
+
 [person 1](https://obohe.com/i/2021/11/12/qjnx4t.png)
 
 [person 2](https://obohe.com/i/2021/11/12/xrylwj.png)
