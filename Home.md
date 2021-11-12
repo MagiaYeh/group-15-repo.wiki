@@ -18,11 +18,11 @@ This template has been designed by Group 15.
 
 ## Personal introuduce (C)
 These are the picture.
-![person 1](https://obohe.com/i/2021/11/12/qjnx4t.png)
-![person 2](https://obohe.com/i/2021/11/12/xrylwj.png)
-![person 2](https://obohe.com/i/2021/11/12/xrymtj.png)
-![person 3](https://obohe.com/i/2021/11/12/xslq78.png)
-![person 3](https://obohe.com/i/2021/11/12/xslow7.png)
+[person 1](https://obohe.com/i/2021/11/12/qjnx4t.png)
+[person 2](https://obohe.com/i/2021/11/12/xrylwj.png)
+[person 2](https://obohe.com/i/2021/11/12/xrymtj.png)
+[person 3](https://obohe.com/i/2021/11/12/xslq78.png)
+[person 3](https://obohe.com/i/2021/11/12/xslow7.png)
 ## Resource list (F)
 Deliverables| Resource name | Amount of resources |Cost
 |--|--|--|--|
