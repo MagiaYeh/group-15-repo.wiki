@@ -42,4 +42,8 @@ Task|Description  |
 [repo2](https://github.com/MagiaYeh/group-15-repo/blob/master/%E6%95%8F%E6%8D%B7%E9%A1%B9%E7%9B%AE%E4%BD%9C%E4%B8%9A%E6%9C%80%E7%BB%88%E7%89%88%201(1).doc)
 [repo3](https://github.com/MagiaYeh/group-15-repo/blob/master/Our%20team%20is%20in%20normal%20status%20this%20week.docx)
 
-# Timups[timpus](https://magiayeh.github.io/group-15-repo/)
+# Timups
+[timpus](https://magiayeh.github.io/group-15-repo/)
+
+## Risk_register
+[risk_register](https://github.com/MagiaYeh/group-15-repo/blob/master/risk_register(1)(1).docx)
