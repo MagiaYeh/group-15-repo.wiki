@@ -21,16 +21,15 @@ This template has been designed by Group 15.
 ## Personal introuduce (C)
 These are the pictures.
 
-[person 1](https://obohe.com/i/2021/11/12/qjnx4t.png)
+![person 1](https://z3.ax1x.com/2021/11/14/I6ONTg.png)
 
-[person 2](https://obohe.com/i/2021/11/12/xrylwj.png)
+![person 2](https://imgtu.com/i/I6XkNQ)
 
-[person 2](https://obohe.com/i/2021/11/12/xrymtj.png)
+![person 2](https://imgtu.com/i/I6XCB8)
 
-[person 3](https://obohe.com/i/2021/11/12/xslq78.png)
+![person 3](https://imgtu.com/i/I6XFAg)
 
-[person 3](https://obohe.com/i/2021/11/12/xslow7.png)
-
+![person 3](https://imgtu.com/i/I6XPHS)
 ## Gantt chart (D)
 [Gantt chart](https://github.com/MagiaYeh/group-15-repo/blob/master/Agile%20Gantt%20chart%20(2)(1).xlsx)
 
