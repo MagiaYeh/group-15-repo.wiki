@@ -23,13 +23,13 @@ These are the pictures.
 
 ![person 1](https://z3.ax1x.com/2021/11/14/I6ONTg.png)
 
-![person 2](https://imgtu.com/i/I6XkNQ)
+![person 2](https://z3.ax1x.com/2021/11/14/I6XLrV.png)
 
-![person 2](https://imgtu.com/i/I6XCB8)
+![person 2](https://z3.ax1x.com/2021/11/14/I6j92R.png)
 
-![person 3](https://imgtu.com/i/I6XFAg)
+![person 3](https://z3.ax1x.com/2021/11/14/I6jZIe.png)
 
-![person 3](https://imgtu.com/i/I6XPHS)
+![person 3](https://z3.ax1x.com/2021/11/14/I6jQMt.png)
 ## Gantt chart (D)
 [Gantt chart](https://github.com/MagiaYeh/group-15-repo/blob/master/Agile%20Gantt%20chart%20(2)(1).xlsx)
 
